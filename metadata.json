@@ -1,0 +1,7 @@
+{
+  "name": "CW Hotel Receptionist",
+  "description": "A conversational AI receptionist for CW Hotel Singapore using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
